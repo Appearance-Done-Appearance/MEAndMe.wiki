@@ -1,1 +1,0 @@
-https://github.com/administration-admin/Has_anbima-outlook.co.th-.wiki.git
